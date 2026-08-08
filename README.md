@@ -1,6 +1,6 @@
 # Verilog N:1 Multiplexer Generator
 
-A small Python script that generates Verilog code for an N-to-1 multiplexer of a configurable data width. You answer a few prompts and it writes a ready-to-open `.v` file to the current directory.
+A Python script that generates Verilog code for an N-to-1 multiplexer of a configurable data width. You answer a few prompts and it writes a ready-to-open `.v` file to the current directory.
 
 ## Features
 
